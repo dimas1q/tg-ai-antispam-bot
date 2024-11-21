@@ -44,15 +44,3 @@
     python spam_bot.py
     ```
     
-
-### Структура проекта
-
-```bash
-spam-bot/
-│
-├── banned_words.txt       # Список запрещённых слов
-├── offensive_words.txt    # Список оскорбительных слов
-├── .env                   # Переменные окружения
-├── spam_bot.py            # Бот
-├── requirements.txt       # Список зависимостей
-└── README.md              # README
