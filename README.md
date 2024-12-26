@@ -41,7 +41,7 @@
     OFFENSIVE_WORDS_FILE_PATH=путь_к_файлу_с_оскорбительными_словами
     ```
 
-    Бот протестирован с моделью `blanchefort/rubert-base-cased-sentiment-rusentiment`, но можно использовать и другие. Список моделей с поддержкой русского языка доступен [тут](https://huggingface.co/models?pipeline_tag=text-classification&language=ru&sort=downloads)
+    Бот протестирован с моделью `blanchefort/rubert-base-cased-sentiment-rusentiment`, но можно использовать и другие. Список моделей с поддержкой русского языка доступен [на данной странице.](https://huggingface.co/models?pipeline_tag=text-classification&language=ru&sort=downloads)
 
 5. Запустите:
     ```bash
